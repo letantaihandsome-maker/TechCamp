@@ -1,0 +1,13 @@
+@"
+# IDE & Server
+.idea/
+.smarttomcat/
+*.iml
+
+# Maven build
+target/
+
+# Biến môi trường & bí mật
+.env
+*.local
+"@ | Set-Content -Path .gitignore -Encoding UTF8
